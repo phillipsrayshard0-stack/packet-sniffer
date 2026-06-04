@@ -1,0 +1,27 @@
+# Packet Sniffer
+
+A Python network packet sniffer built with Scapy that captures and analyzes live network traffic in real time.
+
+## Features
+- Captures live TCP, UDP, and ICMP packets
+- Color coded output by protocol
+- Shows source and destination IP addresses
+- Displays packet size and timestamp
+- Saves all captured packets to a log file
+- Shows protocol summary when stopped
+
+## Requirements
+- Python 3
+- Mac or Linux
+- Admin/sudo access
+
+## Install dependencies
+pip3 install scapy colorama
+
+## Usage
+sudo python3 sniffer.py
+
+Press CTRL+C to stop capturing. A summary will be shown and log saved to packets.log
+
+## Disclaimer
+For educational use only. Only run on networks you own or have permission to monitor.
